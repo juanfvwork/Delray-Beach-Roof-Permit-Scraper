@@ -1,0 +1,23 @@
+{
+  "name": "property-permits-scraper",
+  "version": "1.0.0",
+  "description": "Playwright script to automate property permit searches",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "test": "playwright test"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "web-scraping"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
